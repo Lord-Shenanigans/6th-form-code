@@ -1,0 +1,24 @@
+def intdiv7():
+    a = True
+    value = 0
+    list = []
+    list2 = []
+    failed = 0
+    while a == True:
+        length = int(input("How many numbers are going to be in the list? "))
+        for i in range (length):
+            value = int(input("What is the next number in the list? "))
+            if value == ():
+                value = 0
+            list.append(value)
+        a = False
+    for i in range (length):
+        value = list[i] % 7
+        if value == 0:
+            list2.append(list[i])
+        else:
+            failed += 1
+    print(list2)
+    return list2
+
+intdiv7()
