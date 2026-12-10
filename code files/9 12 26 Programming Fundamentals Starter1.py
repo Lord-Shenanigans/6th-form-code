@@ -1,11 +1,14 @@
 def userName(firstName, lastName, Year):
-    Year = str(Year)
-    Year = Year[-2:]
+    Year = str(Year)[-2:]
     firstName = firstName[0]
-
+    lastName.capitalize()
     return(f"{Year}{lastName}.{firstName}")
 
-firstName = str(input("First Name: "))
-lastName = str(input("Last Name: "))
-Year = int(input ("Year joining: "))
-print(userName(firstName, lastName, Year))
+users = [["John", "Smith",2020],["Amy", "Tees", 2026],["Williamson", "Junior",2020], ["Tiffany", "Toff", 84]]
+user_ids = []
+
+for x in range(len(users)):
+    user = users[x]
+    userName(user[0], user[1], user[2])
+    user_ids.append(userName)
+print(user_ids)
